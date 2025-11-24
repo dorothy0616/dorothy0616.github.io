@@ -1,0 +1,22 @@
+h2{
+    background-color: greenyellow;
+}
+h1{
+    background-color: greenyellow;
+}
+body{
+    background-image: url(../img/Block\ with\ illustration.png);
+    background-size: 1440px 773px;
+}
+body{
+    background-repeat: no-repeat;
+}
+.green{
+    background-color: greenyellow;
+}
+.h2{
+    padding: 100px;
+}
+.button{
+    padding: 20px 35px 20px 35px;
+}
